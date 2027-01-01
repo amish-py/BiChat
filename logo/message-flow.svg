@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-labelledby="t d">
+  <title id="t">How a BiChat message is relayed</title>
+  <desc id="d">Phone A sends a message to Phone B over Bluetooth Classic. Phone B relays it to Phone C and to Phone D, and Phone D relays it on to Phone C.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a9a9a"/>
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="339" rx="18" fill="#000" stroke="#2a2a2a"/>
+
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif" text-anchor="middle">
+    <!-- Phone boxes -->
+    <rect x="40" y="135" width="200" height="70" rx="12" fill="#111" stroke="#777" stroke-width="1.5"/>
+    <text x="140" y="165" fill="#fff" font-size="17" font-weight="700">Phone A</text>
+    <text x="140" y="187" fill="#a6a6a6" font-size="13">writes a message</text>
+
+    <rect x="380" y="135" width="200" height="70" rx="12" fill="#111" stroke="#777" stroke-width="1.5"/>
+    <text x="480" y="165" fill="#fff" font-size="17" font-weight="700">Phone B</text>
+    <text x="480" y="187" fill="#a6a6a6" font-size="13">receives and relays</text>
+
+    <rect x="700" y="40" width="180" height="70" rx="12" fill="#111" stroke="#777" stroke-width="1.5"/>
+    <text x="790" y="70" fill="#fff" font-size="17" font-weight="700">Phone C</text>
+    <text x="790" y="92" fill="#a6a6a6" font-size="13">receives the message</text>
+
+    <rect x="700" y="230" width="180" height="70" rx="12" fill="#111" stroke="#777" stroke-width="1.5"/>
+    <text x="790" y="270" fill="#fff" font-size="17" font-weight="700">Phone D</text>
+
+    <!-- Arrows -->
+    <g stroke="#9a9a9a" stroke-width="1.5" fill="none">
+      <line x1="242" y1="170" x2="376" y2="170" marker-end="url(#arrow)"/>
+      <line x1="582" y1="150" x2="696" y2="84" marker-end="url(#arrow)"/>
+      <line x1="582" y1="190" x2="696" y2="256" marker-end="url(#arrow)"/>
+      <line x1="790" y1="228" x2="790" y2="114" marker-end="url(#arrow)"/>
+    </g>
+
+    <!-- Labels -->
+    <g fill="#a6a6a6" font-size="12">
+      <text x="309" y="158">Bluetooth Classic</text>
+      <text x="628" y="104" text-anchor="end">Bluetooth Classic</text>
+      <text x="628" y="250" text-anchor="end">another connected peer</text>
+      <text x="802" y="176" text-anchor="start">relay</text>
+    </g>
+  </g>
+</svg>

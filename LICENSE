@@ -1,0 +1,67 @@
+BiChat Personal, Non-Commercial, Human-Only Modification License
+Version 1.0
+
+Copyright (c) 2026-2027 Amish Lamsal
+
+Permission is hereby granted, subject to all of the conditions below, for a
+natural person (an individual human being) to view, download, build, install,
+and use this software, its source code, documentation, and original assets
+(collectively, the "Software").
+
+1. Personal Use Only (No Commercial Use)
+   You may use the Software strictly for personal, private, educational, or
+   non-commercial research purposes. You may not use, sell, rent, lease,
+   sublicense, distribute, host, monetize, or otherwise exploit the Software
+   or any derivative work for commercial purposes, monetary compensation,
+   business or enterprise operations, or as part of any commercial product or
+   service, without prior written permission from the copyright holder.
+
+2. No AI Modification, Generation, or Training
+   The Software may not be modified, refactored, rewritten, patched, ported,
+   translated, extended, or used as the basis for derivative works by any
+   artificial intelligence system, machine learning model, large language model
+   (LLM), coding assistant, or automated code-generation agent—whether directly
+   or through human-prompted automation.
+
+   Any modification to the Software permitted under this License must be
+   authored exclusively by a human being.
+
+   In addition, the Software may not be copied, scraped, ingested, uploaded,
+   or used to train, fine-tune, distill, benchmark, or evaluate any artificial
+   intelligence or machine learning model, dataset, or service without prior
+   written permission from the copyright holder.
+
+3. Human-Authored Personal Modifications
+   An individual human being may manually modify a local copy of the Software
+   solely for their own personal, non-commercial use. You may not publicly
+   redistribute the Software or any modified version without prior written
+   permission from the copyright holder.
+
+4. Attribution and Preservation of Notice
+   This copyright notice and this License must be included unchanged in all
+   copies or substantial portions of the Software. You may not remove or alter
+   any author attribution, logo, or licensing notice.
+
+5. Third-Party Components
+   Third-party libraries, tools, and models referenced or downloaded by this
+   project are NOT governed by this License and remain subject to their own
+   respective licenses. In particular, the Qwen2.5-0.5B-Instruct model
+   downloaded separately is licensed under the Apache License 2.0 (see
+   assets/models/LICENSE-QWEN-2.5.txt).
+
+6. Termination
+   Any violation of the terms of this License automatically terminates your
+   rights under it. Upon termination, you must cease using and delete all
+   copies of the Software in your possession.
+
+7. No Warranty and Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF
+   OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+For commercial licensing, AI usage exceptions, or redistribution permissions,
+contact the copyright holder via https://github.com/amish-py.
